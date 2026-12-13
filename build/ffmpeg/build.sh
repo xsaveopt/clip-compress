@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-FFMPEG_VERSION=9.0.1
+FFMPEG_VERSION=9.1
 OPUS_VERSION=1.6.1
-DAV1D_VERSION=1.5.4
+DAV1D_VERSION=1.5.5
 NV_CODEC_VERSION=13.1.15.0
 
 host=x86_64-w64-mingw32
